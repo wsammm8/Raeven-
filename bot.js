@@ -14,7 +14,7 @@ const path = require('path');
 
 // ─── إعدادات البوت ───────────────────────────────────────────────
 const config = {
-  token: 'MTUwMzkxMjU5ODU2MTc1NTI5OA.GLmWWw.RCQorNWq0fF_hhSE532mwd7q5pg9vXTApdbAOk',
+  token: 'MTUwMzkxMjU5ODU2MTc1NTI5OA.GLmWWw.RCQorNWq0fF_hhSE532mwd7q5pg9vXTApdbAOk'',
   clientId: '1503912598561755298',
   prefix: '!',
   color: '#5865F2',
